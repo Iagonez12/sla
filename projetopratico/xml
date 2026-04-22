@@ -1,0 +1,31 @@
+create table tabela_nat_de_produtos (
+    ID_produto int primary key,
+    nome varchar (100),
+    descricao varchar(100),
+    preço decimal (4,2),
+    quantidade int,
+    categoria varchar (100),
+)
+
+
+create table tabela_nat_de_clientes (
+    ID_cliente int primary key,
+    nome varchar (100),
+    sobrenome varchar (100),
+    e-mail varchar(100),
+    endereco Varchar (100),
+    telefone int.
+)
+
+
+crete table tabela_nat_de_itens(
+ID_item int primary key,
+)
+
+
+create table tabela_nat_de_pedidos (
+    ID_produto,
+    ID_cliente,
+    data datetime,
+    ID_itens
+ )
